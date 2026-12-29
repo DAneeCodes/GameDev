@@ -1,0 +1,38 @@
+#pragma once
+#include "block.h"
+#include "position.h"
+
+class LBlock : public Block {
+public:
+    LBlock();
+};
+
+class TBlock : public Block {
+public:
+    TBlock();
+};
+
+class IBlock : public Block {
+public:
+    IBlock();
+};
+
+class SBlock : public Block {
+public:
+    SBlock();
+};
+
+class JBlock : public Block {
+public:
+    JBlock();
+};
+
+class OBlock : public Block {
+public:
+    OBlock();
+};
+
+class ZBlock : public Block {
+public:
+    ZBlock();
+};
